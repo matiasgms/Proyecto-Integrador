@@ -1,0 +1,170 @@
+.logo {
+  display: inline-block;
+}
+
+.logo img {
+  display: block;
+  height: 48px;
+  width: auto;
+}
+
+:root {
+    --color-primary: #00AED1;
+    --color-secondary: #044755;
+    --color-accent: #006377;
+    --color-background: #EAE3D1;
+    --color-text: #000000;
+    --color-blanco: #FFFFFF;
+    --font-heading: 'Literata', serif;
+    --font-body: 'Poppins', sans-serif;
+    --max-width: 1100px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+header {
+    background-color: var(--color-primary);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 1rem;
+} 
+
+.nav-links {
+    display: flex;
+    gap: 1.8rem;
+}
+
+.nav-links a {
+    color: var(--color-secondary);
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--color-blanco);
+}
+
+/* Footer y nav de Footer */
+
+footer {
+    background-color: var(--color-secondary);
+    color: var(--color-blanco);
+    padding: 2.5rem 1rem;
+    text-align: center;
+    margin-top: auto;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        Text-align: center;
+    }
+}
+
+/* Botones reutilizables */
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    border: none;
+    background-color: var(--color-primary);
+    color: var(--color-blanco);
+    border-radius: 30px;
+    Font-size: 1rem;
+    text-align: center; 
+    cursor: pointer;
+    transition: background-color 0.3s, background-color 0.2s ease-in-out;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-blanco);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-accent);
+}
+
+
+/* HERO */
+
+.hero {
+   width: 100%;
+   min-height: 80vh;
+   background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../assets/Hero.jpg');
+   background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--color-blanco);
+    padding: 2rem;
+    gap: 1.2rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
