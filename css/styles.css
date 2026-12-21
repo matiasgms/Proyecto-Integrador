@@ -175,3 +175,66 @@ footer {
 max-width: 700px;
 margin-bottom: 1rem;
 }
+
+/* HABITACIONES Cards */
+
+.page-title {
+    font-weight: 400;
+    text-align: center;
+    margin: 2rem 0;
+    font-size: 2.5rem;
+    color: var(--color-secondary);
+}
+
+.cards-section {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 1rem 2rem 3rem;
+}
+
+.cards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.card {
+    background-color: var(--color-blanco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    flex: 1 1 280px;
+    max-width: 320px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    flex: 1;
+}
+
+.card-body h2 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    color: var(--color-secondary);
+    font-weight: 400;
+    
+}
+
+
+.card-body p {
+    flex: 1;
+    font-size: 0.95rem;
+}
+
