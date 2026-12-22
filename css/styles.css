@@ -201,7 +201,7 @@ margin-bottom: 1rem;
 
 .card {
     background-color: var(--color-blanco);
-    border-radius: 12px;
+    border-radius: 40px;
     overflow: hidden;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     flex: 1 1 280px;
@@ -238,3 +238,25 @@ margin-bottom: 1rem;
     font-size: 0.95rem;
 }
 
+/* GALERIA */
+
+.gallery-section {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 1rem 2rem 3rem;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.gallery-item {
+    flex: 1 1 220px;
+    height: 220px;
+    object-fit: cover;
+    border: 8px;
+    border-radius: 40px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
