@@ -24,7 +24,101 @@
       </nav>
     </header>
 
-    <main></main>
+    <main>
+       <h1 class="page-title">Contacto</h1>
+      <section class="contact-section">
+        <form action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Nombre completo</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Escriba su nombre completo"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="sunombre@ejemplo.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Teléfono</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+54 11 1234-5678"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="reason">Motivo de contacto</label>
+            <select id="reason" name="reason" required>
+              <option value="" disabled selected>Seleccione una opción</option>
+              <option value="reserva">Reserva de Suite Ocean Deluxe</option>
+              <option value="eventos">Reserva de Suite Premium</option>
+              <option value="trabajo">Reserva de Suite Islara Grand</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+
+          <fieldset>
+            <legend>¿Es su primera vez en Islara Grand Hotels & Resorts?</legend>
+            <div class="radio-group">
+              <div>
+                <input
+                  type="radio"
+                  id="first-yes"
+                  name="first-visit"
+                  value="si"
+                  required
+                />
+                <label for="first-yes">Sí</label>
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  id="first-no"
+                  name="first-visit"
+                  value="no"
+                  required
+                />
+                <label for="first-no">No</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="comment">Mensaje</label>
+            <textarea
+              id="comment"
+              name="comment"
+              placeholder="Cuéntenos en qué podemos ayudar..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-buttons">
+            <button type="submit" class="btn btn-primary">
+              Enviar mensaje
+            </button>
+            <button type="reset" class="btn btn-secondary">
+              Limpiar formulario
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
 
     <footer>
         <ul class="footer-nav">
